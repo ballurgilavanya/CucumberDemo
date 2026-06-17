@@ -1,0 +1,5 @@
+12:59:33.890 [main] DEBUG - Parsing relationship: /_rels/.rels
+12:59:33.914 [main] DEBUG - Parsing relationship: /xl/_rels/workbook.xml.rels
+12:59:33.915 [main] DEBUG - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+12:59:33.915 [main] DEBUG - Parsing relationship: /xl/worksheets/_rels/sheet2.xml.rels
+12:59:33.915 [main] DEBUG - Parsing relationship: /_rels/.rels
